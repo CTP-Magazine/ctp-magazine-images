@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- WiseTrax / WiseTracker app icon. Two-tone "W" monogram in the default
+       Bright theme palette: bg #1c2027, "Wise" half #e8e8f0, "Trax" half
+       accent #3a7fbf. Square master; OS / browser mask the corners as needed. -->
+  <rect x="0" y="0" width="512" height="512" rx="115" ry="115" fill="#1c2027"/>
+  <rect x="2" y="2" width="508" height="508" rx="113" ry="113" fill="none" stroke="#313945" stroke-width="3"/>
+  <g fill="none" stroke-width="47" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="110,143 187,369 264,215" stroke="#e8e8f0"/>
+    <polyline points="264,215 340,369 417,143" stroke="#3a7fbf"/>
+  </g>
+</svg>
